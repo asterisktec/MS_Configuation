@@ -23,6 +23,6 @@ sitename="${sitename//[$'\n']/}"
 printf "$sitename" > /opt/wellpass/unifi_ip
 #
 echo ""
-echo "Site Name has been updated to $sitename as requested."
-echo "" ; sleep 2
+echo "System IP has been updated to $sitename as requested."
+echo "Restart browser to make changes effective." ; sleep 2
 #
