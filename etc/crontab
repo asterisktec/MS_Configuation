@@ -24,4 +24,5 @@ PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin
 #
 # Restart the browser at 3:00am each night
 #
-0 3 * * *  wpadmin  
+0 10 * * *  wpadmin  restart_browser
+#
