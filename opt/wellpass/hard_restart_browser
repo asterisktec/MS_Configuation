@@ -9,6 +9,10 @@ IP_ADDR=$(cat /opt/wellpass/unifi_ip)
 #
 URL="https://$IP_ADDR"
 #
+# Clear System Cache
+#
+sync && echo 3 | tee /proc/sys/vm/drop_caches
+#
 # Launch Chromium in kiosk mode
 #
 DISPLAY=:0 chromium --disable-infobars \
