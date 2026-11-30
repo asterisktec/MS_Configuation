@@ -22,15 +22,6 @@ PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin
 47 6	* * 7	root	test -x /usr/sbin/anacron || { cd / && run-parts --report /etc/cron.weekly; }
 52 6	1 * *	root	test -x /usr/sbin/anacron || { cd / && run-parts --report /etc/cron.monthly; }
 #
-# Run speedtest every 3 hours and append to file.
+# Restart the browser at 3:00am each night
 #
-0 */3 * * * wpadmin	run_speedtest
-#
-# Email results every day at 9:00am 
-#
-0 9 * * * wpadmin    /opt/wellpass/send_email
-#
-# Archive old records at 14:00
-#
-0 14 * * * wpadmin  wp-dataclean >/dev/null 2>&1
-#
+0 3 * * *  wpadmin  
