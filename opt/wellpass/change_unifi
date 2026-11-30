@@ -9,6 +9,13 @@ fi
 #
 echo "Updating the UniFi IP Address"
 echo ""
+#
+current_setting=$(cat /opt/wellpass/unifi_ip)
+#
+echo "Current IP address is $current_setting"
+#
+echo ""
+#
 read -p "Enter the new UniFi Address: " sitename
 #
 sitename="${sitename//[$'\n']/}"
