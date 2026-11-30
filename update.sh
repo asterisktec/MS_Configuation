@@ -45,7 +45,7 @@ echo "Linking menu and other scripts." ; sleep 1
 # remove old links
 # 
 rm /usr/bin/wp-diagnostics
-rm /usr/share/plymouth/themes/spinfinity/header-image.png
+rm /usr/share/plymouth/debian-logo.png
 rm /usr/bin/change_sitename
 rm /usr/bin/change_unifi
 rm /usr/bin/restart_browser
@@ -60,7 +60,7 @@ ln -s /opt/wellpass/restart_browser /usr/bin/
 ln -s /opt/wellpass/config/motd /etc/
 ln -s /opt/wellpass/hard_restart_browser /usr/bin/
 ln -s /opt/wellpass/config/autostart /home/wpadmin/.config/openbox/
-ln -s /opt/wellpass/config/header-image.png /usr/share/plymouth/themes/spinfinity/
+ln -s /opt/wellpass/config/header-image.png /usr/share/plymouth/debian-logo.png
 #
 # Setting as executable
 #
