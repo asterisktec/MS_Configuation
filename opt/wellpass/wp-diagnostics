@@ -17,7 +17,7 @@ CHOICE=$(whiptail --title "- $HOSTNAME - $site -" --ok-button "Run Choice" --can
 "4" "Change UniFi Address" \
 "5" "Restart Browser" \
 "6" "Clear Browser Cache" \
-"7" "Nuke Browser" \
+"7" "Nuke Browser Config" \
 "8" "PI Process Monitor" \
 "9" "Configure Raspberry-PI" \
 "10" "Update and Upgrade Software" \
