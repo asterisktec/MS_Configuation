@@ -13,6 +13,8 @@ killall chromium
 #
 # Delete the entire Chromium directory
 #
+cp .config/chromium /.config/chromium_old/
+#
 # rm -rf .config/chromium/
 #
 hard_restart_browser
