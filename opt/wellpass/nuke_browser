@@ -2,9 +2,9 @@
 #
 clear
 echo "Are you ABSOLUTELY sure you wish to do this?"
-read -p "Answer yes or no" answer
+read -p "Answer yes or no: " answer
 #
-if $answer=yes; then
+if [ "$answer" = "yes" ]; then
 echo "Clearing Chromium configuration..." ; sleep 2
 #
 # Nuke browser will obliterate all browser cache and settings
