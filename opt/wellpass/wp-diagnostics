@@ -3,6 +3,7 @@
 current_ip=$(hostname -I)
 site=$(cat /opt/wellpass/site_name)
 release=$(cat /opt/wellpass/version)
+unifi=$(cat /opt/wellpass/unifi_ip)
 #
 if [[ $(/usr/bin/id -u) -ne 0 ]]; then
     echo "Not running with sufficient permissions, please use sudo."
@@ -10,7 +11,7 @@ if [[ $(/usr/bin/id -u) -ne 0 ]]; then
 fi
 #
 # Create a visual menu box
-CHOICE=$(whiptail --title "- $HOSTNAME - $site -" --ok-button "Run Choice" --cancel-button "Exit Menu" --clear --menu "\nWellPass Diagnostics $release\nServer IP Address's: $current_ip \nChoose an option:" 21 64 8 \
+CHOICE=$(whiptail --title "- $HOSTNAME - $site -" --ok-button "Run Choice" --cancel-button "Exit Menu" --clear --menu "\nWellPass Diagnostics $release\nServer IP Address's: $current_ip \nUniFi IP: $unifi\nChoose an option:" 22 64 8 \
 "1" "Check WiFi Signal" \
 "2" "Configure Network Settings" \
 "3" "Change Sitename" \
