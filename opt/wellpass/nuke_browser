@@ -18,7 +18,7 @@ echo "Backing up old configuration."
 cp -r /home/wpadmin/.config/chromium/ /home/wpadmin/.config/chromium_old/
 #
 echo "Deleting Chromium configuration" ; sleep 1
-# rm -rf /home/wpadmin/.config/chromium/
+rm -rf /home/wpadmin/.config/chromium/
 #
 echo "Browser data has been cleared."
 echo "Data has been backed up to ./config/chromium_old"
