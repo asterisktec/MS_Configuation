@@ -19,7 +19,7 @@ cp -r /home/wpadmin/.config/chromium/ /home/wpadmin/.config/chromium_old/
 #
 echo "Browser data has been cleared."
 echo "Data has been backed up to ./config/chromium_old"
-echo "Restart browser to start with fresh install.." ; sleep 1
+echo "Restart browser to start with fresh install.." ; sleep 3
 #
 else
 #
