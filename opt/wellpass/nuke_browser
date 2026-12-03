@@ -13,11 +13,11 @@ killall chromium
 #
 # Delete the entire Chromium directory
 #
-cp .config/chromium /.config/chromium_old/
+cp -r /home/wpadmin/.config/chromium/ home/wpadmin/.config/chromium_old/
 #
 # rm -rf .config/chromium/
 #
-hard_restart_browser &
+hard_restart_browser 3>&1 1>&2 2>&3
 #
 else
 #
