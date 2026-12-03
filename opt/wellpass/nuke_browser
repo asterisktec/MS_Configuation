@@ -2,7 +2,7 @@
 #
 clear
 echo "Are you ABSOLUTELY sure you wish to do this?"
-read "Answer yes or no" answer
+read -p "Answer yes or no" answer
 #
 if $answer="yes"; then
 echo "Clearing Chromium configuration..." ; sleep 2
