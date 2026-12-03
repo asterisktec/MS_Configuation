@@ -15,7 +15,7 @@ killall chromium
 #
 cp -r /home/wpadmin/.config/chromium/ /home/wpadmin/.config/chromium_old/
 #
-rm -rf /home/wpadmin/.config/chromium/
+# rm -rf /home/wpadmin/.config/chromium/
 #
 echo "Browser data has been cleared."
 echo "Data has been backed up to ./config/chromium_old" ; sleep 2
