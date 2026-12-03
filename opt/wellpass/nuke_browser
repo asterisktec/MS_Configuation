@@ -5,7 +5,7 @@ echo "Are you ABSOLUTELY sure you wish to do this?"
 read -p "Answer yes or no: " answer
 #
 if [ "$answer" = "yes" ]; then
-echo "Clearing Chromium configuration..." ; sleep 2
+echo "Terminating Chromium sessions..." ; sleep 2
 #
 # Nuke browser will obliterate all browser cache and settings
 #
@@ -13,8 +13,11 @@ killall chromium
 #
 # Delete the entire Chromium directory
 #
+echo "Backing up old configuration."
+#
 cp -r /home/wpadmin/.config/chromium/ /home/wpadmin/.config/chromium_old/
 #
+echo "Deleting Chromium configuration" ; sleep 1
 # rm -rf /home/wpadmin/.config/chromium/
 #
 echo "Browser data has been cleared."
